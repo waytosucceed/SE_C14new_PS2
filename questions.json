@@ -1,0 +1,172 @@
+{
+  "heading": "SE6_X,Y Relation Tables",
+  "topics": [
+    {
+      "heading": "X,Y Relation Tables",
+      "questions": [
+       {
+          "questionNo": 1,
+          "question": "Complete the following table by filling the blank boxes.<br>The rule that relates x and y is:y = x + 2",
+          "displayType": "table",
+          "tableStructure": [
+            ["x", "3", "7", "12", "20"],
+            ["y", "5", "INPUT", "INPUT", "INPUT"]
+          ],
+          "input": ["", "", ""],
+          "answer": ["9", "14", "22"]
+        },
+        {
+          "questionNo": 2,
+          "question": "The rule that relates x and y is: y = x + 6<br>Complete the table:",
+          "displayType": "table",
+          "tableStructure": [
+            ["x", "5", "0", "2", "4","10"],
+            ["y", "INPUT", "INPUT", "8", "INPUT", "INPUT"]
+          ],
+          "input": ["", "", "", ""],
+          "answer": ["11", "6", "10", "16"]
+        },
+        {
+          "questionNo": 3,
+          "question": "Complete the following table by filling the blank boxes.",
+          "displayType": "table",
+          "tableStructure": [
+            ["x", "3", "10", "11", "7","50"],
+            ["y=2x-4", "INPUT", "16", "INPUT", "INPUT", "INPUT"]
+          ],
+          "input": ["", "", "", ""],
+          "answer": ["2", "18", "10", "96"]
+        },
+        {
+          "questionNo": 4,
+          "question": "Complete the following table by filling the blank boxes.<br>The rule that relates x and y is: y = 3x - 10",
+          "displayType": "table",
+          "tableStructure": [
+            ["x", "2", "INPUT", "5", "INPUT","6"],
+            ["y", "INPUT", "2", "INPUT", "-10", "INPUT"]
+          ],
+          "input": ["", "", "", "",""],
+          "answer": ["4", "0", "-4", "5","8"]
+        },
+        {
+          "questionNo": 5,
+          "question": "Complete the following table by filling the blank boxes. The rule that relates x and y is: <br>y = x² − 3",
+          "displayType": "table",
+          "tableStructure": [
+            ["x", "2", "INPUT", "4", "INPUT","6"],
+            ["y", "INPUT", "-2", "INPUT", "22", "INPUT"]
+          ],
+          "input": ["", "", "", "",""],
+          "answer": ["1", "5", "1", "13","33"]
+        },{
+    "questionNo": 6,
+    "question": ["If the relation between x and y is given by the rule:<br> y = 2x + 5, then when x = 6, y = 17."],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": ["If x relates to y by the rule:<br> y = (x ÷ 4) + 2, then when x = 16, y = 8. "],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": ["If x = 4 and y = 10, which of the following could represent the relationship between x and y?"],
+    "options": [
+      { "text": "y = x + 6" },
+      { "text": "y = 2x + 2" },
+      { "text": "y = x² − 6" },
+      { "text": "All of them" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 9,
+    "question": ["Which rule best describes the relationship between x and y?"],
+    "options": [
+      { "text": "y = 2x + 1" },
+      { "text": "y = x + 5" },
+      { "text": "y = 3x + 2" },
+      { "text": "y = 2x + 3" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/1.png"
+  },
+  {
+    "questionNo": 10,
+    "question": ["Find the rule that fits the table below:"],
+    "options": [
+      { "text": "y = 4x" },
+      { "text": "y = 3x + 3" },
+      { "text": "y = 2x + 5" },
+      { "text": "y = x² + 3" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/2.png"
+  },
+  {
+    "questionNo": 11,
+    "question": ["Which of the following rule fits for x = 3 and y = 8?"],
+    "options": [
+      { "text": "y = 2x + 2" },
+      { "text": "y = x² + 1" },
+      { "text": "y = 10 − x" },
+      { "text": "None of them" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": ["Which of the following rule fits for the values x = 4 and y = 9?"],
+    "options": [
+      { "text": "A) y = 2x + 1" },
+      { "text": "B) y = x² − 7" },
+      { "text": "C) Both A and B" },
+      { "text": "D) y = x + 3" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": ["Which of the following rule fits for x = 2 and y = 6?"],
+    "options": [
+      { "text": "A) y = x² + 2" },
+      { "text": "B) y = 12 - x" },
+      { "text": "C) y = 3x" },
+      { "text": "D) Both A and C" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 14,
+    "question": ["If x = 5 and y = 14, which rule fits?"],
+    "options": [
+      { "text": "y = 2x + 5" },
+      { "text": "y = x² − 10" },
+      { "text": "y = 20 − x" },
+      { "text": "None of them" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 15,
+    "question": ["If x = 6 and y = 13, which rule fits?"],
+    "options": [
+      { "text": "y = 2x + 1" },
+      { "text": "y = x + 7" },
+      { "text": "y = x² − 23" },
+      { "text": "All of them" }
+    ],
+    "answer": 3
+  }
+      ]
+    }
+  ]
+}
